@@ -1,0 +1,180 @@
+decision,track,artist,uri,reason,confidence,source_report,source_basis
+remove,2000 Seasons,Talib Kweli,spotify:track:5fAacciZPmLLFrr8RZ5fvn,"conscious deep cut, low workout urgency",medium,deep-big-workout-audit.md,artist/track fit judgment
+remove,40 Winks,Jonwayne,spotify:track:0BF6hJi4yDcI6sylcGH2TS,"sleepy/headphone rap by title and artist, no bump",high,deep-big-workout-audit.md,artist/title fit judgment
+remove,4000 Miles,Blackalicious;Chali 2na;Lateef The Truthspeaker,spotify:track:3MnNNfqijV7k4Dj7yrSQ4g,"long conscious posse track, low workout urgency",medium,deep-big-workout-audit.md,duration_ms 275306 + artist fit
+remove,95 Radios,Open Mike Eagle;Has-Lo,spotify:track:1mFwJtUGsw3chi8bci8xe8,headphone indie rap; low bump,high,deep-big-workout-audit.md,artist fit judgment
+remove,A Better Place,clipping.,spotify:track:4zx4pi0DHGKX0cn4KCoUpz,"experimental concept-rap, low workout bump",high,deep-big-workout-audit.md,artist/track fit judgment
+remove,A To G,Blackalicious,spotify:track:1wONFA3VAwtJAfMUaaOskg,"alphabet/novelty technical rap; clever, not workout",high,deep-big-workout-audit.md,known track concept + fit judgment
+remove,A8,Black Eyed Peas,spotify:track:2oLE9LW7QKBBufjYrq0hWz,"pre-pop BEP backpack/funk groove, not nasty BIG energy",high,deep-big-workout-audit.md,artist/album fit judgment
+remove,Acid Raindrops,People Under The Stairs;Camel MC,spotify:track:5vh9GfhmvKwEGN7uCwtGwp,stoned chill classic; anti-workout,high,deep-big-workout-audit.md,known track feel + duration_ms 295800
+remove,"America, the Beautiful",Homeboy Sandman,spotify:track:1C2bW1G1XlrybSkYAKOZ3x,"concept/indie rap, not banger",high,deep-big-workout-audit.md,artist/title fit judgment
+remove,Apocalypse (feat. Refugee All Stars),Wyclef Jean;Refugee All Stars,spotify:track:5y5aFlTMuKQCzhGsGdATap,non-rap/world-crossover contamination risk,high,deep-big-workout-audit.md,artist/album fit judgment
+remove,Astronomy (8th Light),Black Star;Weldon Irvine,spotify:track:1mIpDPCehnf3EPk6J4ZCUF,"thoughtful/jazzy Black Star, low workout intensity",high,deep-big-workout-audit.md,known track feel
+remove,Aural Pleasure,Blackalicious;Jaguar Wright,spotify:track:0pyqmKFk1knSG1UDFiMPMT,"soulful alt-rap/R&B, nearly 5 min; not BIG nasty",high,deep-big-workout-audit.md,duration_ms 287133 + feature fit
+remove,Betrayal,Gang Starr;Scarface,spotify:track:2NfioDKlmK0D0Qe4LwVcKH,"heavy story track, nearly 5 minutes; drags workout",high,deep-big-workout-audit.md,duration_ms 291040 + known track feel
+remove,Between The Lines,Atmosphere,spotify:track:0hcExTjYG71tbDB0eHTfqV,"5:19 Atmosphere headphone rap, workout drag",high,deep-big-workout-audit.md,duration_ms 319480 + artist fit
+remove,Blue Flowers,Dr. Octagon,spotify:track:4nyOj2XfLrNhw9BdanuBIp,"iconic weird/slow sci-fi rap, not workout",high,deep-big-workout-audit.md,known track feel
+remove,Bonita Applebum,A Tribe Called Quest,spotify:track:3rHaA18ShjTriZK2jIZtuu,"classic love-jazz rap, not workout",high,deep-big-workout-audit.md,known track feel
+remove,Bop Gun (One Nation) - Remastered,Ice Cube;George Clinton,spotify:track:6ahvJBzznCQvbJt0SmqtkL,11-minute funk detour; impossible workout pacing,high,deep-big-workout-audit.md,duration_ms 665160 + genre switch
+remove,Born 2 Live,O.C.,spotify:track:5WL2DNYOtY7dgeDS8iDpvY,"reflective classic, low-energy workout drag",high,deep-big-workout-audit.md,known track feel
+remove,Brain Washers,Blackalicious;Ben Harper,spotify:track:6YSI178UZWorERvsrFJiw2,6:22 and Ben Harper genre drift; hard no for workout,high,deep-big-workout-audit.md,duration_ms 382853 + feature/artist fit
+remove,Bridging The Gaps,Black Eyed Peas,spotify:track:4Q9IU1qKJ7Zrpr0BvgS8co,nearly 5-minute BEP backpack cut; low hard-rap fit,medium,deep-big-workout-audit.md,duration_ms 296600 + artist fit
+remove,Brown Skin Lady,Black Star,spotify:track:3Mz4AoWIedMfzCib1LYwMZ,"5:46 love/poetry track, beautiful but workout poison",high,deep-big-workout-audit.md,duration_ms 346666 + known track feel
+remove,Buddah In the Air (feat. Carl Thomas & Gob Goblin),The Beatnuts;Carl Thomas;Gob Goblin,spotify:track:6Tn4B1f1sTb9u7Ss2mBazB,"6+ minutes, weed/R&B sprawl; brutal pacing",high,deep-big-workout-audit.md,duration_ms 373933 + fit judgment
+remove,Cali To New York,Black Eyed Peas;De La Soul,spotify:track:7zRjHhdMEVyEOgSUgptmsE,long polite backpack crossover; low punch,medium,deep-big-workout-audit.md,duration_ms 287906 + artist fit
+remove,Can It Be All So Simple / Intermission,Wu-Tang Clan,spotify:track:1Mi6uegC4pRxQZw1CB5Fk9,6:54 with intermission; classic material but bad pacing,high,deep-big-workout-audit.md,duration_ms 414600 + title/intermission
+remove,Can You Still Love Me,Craig Mack,spotify:track:7j5dXEuWjb7cnnQvWhfw1u,"R&B-ish title/vibe, low workout fit",medium,deep-big-workout-audit.md,title/artist fit judgment
+remove,Claimin' I'm a Criminal,Brand Nubian,spotify:track:7D0Ha22KkUjluW7nrQz7Mw,5:29 and not high-energy enough,medium,deep-big-workout-audit.md,duration_ms 329640 + fit judgment
+remove,Coffee,Aesop Rock;John Darnielle,spotify:track:7efgw8QUcsUdcEEYcLh7Pv,9:34 track with indie-rock hidden/extended structure; absolute pacing murder,high,deep-big-workout-audit.md,duration_ms 574040 + feature fit
+remove,Day One,Blackalicious,spotify:track:6bGuNHuwJH1G8HgGxZn7I6,long earnest alt-rap; not BIG bump,medium,deep-big-workout-audit.md,duration_ms 292506 + artist fit
+remove,Deception,Blackalicious,spotify:track:2R0MySb9tgrWIv2mttYAYR,"5:12 conscious alt-rap, not bump-first",high,deep-big-workout-audit.md,duration_ms 311760 + artist fit
+remove,Don't Forget The Bass,Del The Funky Homosapien,spotify:track:750dKufMLvbyPcCLtILMQF,long quirky Del cut; more head-nod than gym attack,high,deep-big-workout-audit.md,duration_ms 275573 + artist fit
+remove,Examination Of What,Digable Planets,spotify:track:6S4guhU5el6R2LjAeB05ur,"jazz-rap chill, 4:44; not gym",high,deep-big-workout-audit.md,duration_ms 284226 + artist fit
+remove,Eyes,Homeboy Sandman,spotify:track:4NzZtJJLlSgUL1qzmygj2N,"headphone/indie rap, low bump",high,deep-big-workout-audit.md,artist fit judgment
+remove,"Fellowship (feat. Senim Silla, One Be Lo & Athletic Mic League)",Binary Star;Senim Silla;One Be Lo;Athletic Mic League,spotify:track:7qMiNZ3rL33wO2SlFkYU9M,5:41 backpack posse cut; too long/headphone,high,deep-big-workout-audit.md,duration_ms 341499 + artist fit
+remove,First In Flight,Blackalicious;Gil Scott-Heron,spotify:track:7d8Mpo4qirv4MZ0eJsKUM5,"uplifting conscious rap, not hard; 4:32",medium,deep-big-workout-audit.md,artist/feature fit judgment
+remove,For Pete's Sake,Pete Rock & C.L. Smooth,spotify:track:1y85Gm1VkI0kLXIv4Gpcip,"5:54 smooth old-school groove, too long",high,deep-big-workout-audit.md,duration_ms 354640 + artist fit
+remove,Free or Dead,Atmosphere,spotify:track:6cc83k7wJppk4PysZyaRpL,slow headphone rap; momentum sag,high,deep-big-workout-audit.md,artist/track fit judgment
+remove,Ghettos of the Mind,Pete Rock & C.L. Smooth,spotify:track:6ncdTy6zTKm1ldLHHdYmVB,"smooth 5-minute head-nod, not workout",high,deep-big-workout-audit.md,duration_ms 302986 + artist fit
+remove,Green Light,Jonwayne;Anderson .Paak,spotify:track:5PycJHxshGJkLaNm9TV9xk,"headphone/stoner vibe, nearly 5 minutes",medium,deep-big-workout-audit.md,duration_ms 292787 + artist fit
+remove,Habitat,Mos Def,spotify:track:18uybjGpRLZPrfX9SxceAW,"reflective neighborhood storytelling, low workout punch",high,deep-big-workout-audit.md,known track feel
+remove,Hand of a Dead Body,Scarface,spotify:track:4DUZTdt8jyi9xI2lremkPk,screwed version + 5:32 = workout mud,high,deep-big-workout-audit.md,album '(Screwed)' + duration_ms 332720
+remove,Hey Young World,Slick Rick,spotify:track:38XOEv37waF4pd8Ztmna7K,classic but gentle/message rap; workout drag,high,deep-big-workout-audit.md,known track feel
+remove,His Name Is Mutty Ranks,A Tribe Called Quest,spotify:track:5aZFsy9YX9jqP7v7Hxhjam,short skit/novelty-ish cut; disrupts flow,high,deep-big-workout-audit.md,duration_ms 116266 + title fit
+remove,Hymnal,Open Mike Eagle;Sammus,spotify:track:2jTJKV2ANiG5XiRHLFYLUR,"abstract/indie rap energy, too thinky for workout",high,deep-big-workout-audit.md,artist/track fit judgment
+remove,I Seen a Man Die,Scarface,spotify:track:007j6hW7SkZHOMqwoUigt5,"classic, but tragic slow narrative; no workout pace",high,deep-big-workout-audit.md,known track feel + duration_ms 319853
+remove,If It Wasn't for You,Handsome Boy Modeling School;De La Soul;Starchild Excalibur,spotify:track:6Pxuy2KSwUW8TJKSOvaKSz,"quirky lounge/alt-rap contamination, not workout",high,deep-big-workout-audit.md,artist/album fit judgment
+remove,Journey to Anywhere,Ugly Duckling,spotify:track:6FV8Sh36zbjwu7cVfrHII7,lighthearted throwback rap; too cute for BIG,medium,deep-big-workout-audit.md,artist fit judgment
+remove,Keep Ya Head Up,2Pac,spotify:track:4Tttv4p2xuAq1LpQ7LI95E,classic message song; not workout pace,high,deep-big-workout-audit.md,known track feel
+remove,Kill The Messenger,Aesop Rock,spotify:track:2zTAcFNGbuZOG7v5KFwRau,dense Aesop headphone rap; nearly 5 minutes,high,deep-big-workout-audit.md,duration_ms 294706 + artist fit
+remove,Kirby,Aesop Rock,spotify:track:2su0qcl5GeLqhsAmDOcUPG,"cat song novelty; funny, not BIG workout",high,deep-big-workout-audit.md,known track concept
+remove,"Le Bien, Le Mal",Guru;MC Solaar,spotify:track:0nwnaHLObT2ZEkrNAfryEB,Jazzmatazz/French jazz-rap detour,high,deep-big-workout-audit.md,album/artist fit judgment
+remove,Lifesaver,Guru;Baybe,spotify:track:6pvd8OBnYlV6FqskUOvWlx,Jazzmatazz/R&B jazz rap contamination,high,deep-big-workout-audit.md,album/feature fit judgment
+remove,Look into My Eyes,Bone Thugs-N-Harmony,spotify:track:4ISp82TYvp9G3HTA2dPzQu,melodic/slow Bone soundtrack feel; not hard enough,medium,deep-big-workout-audit.md,known track feel
+remove,Lost in the Feelin',Latyrx,spotify:track:0ByUXjqfL8YmEsA62Xjqpj,5-minute alt-rap groove; likely pacing drag,medium,deep-big-workout-audit.md,duration_ms 299600 + artist fit
+remove,Love Won't Wait,Black Eyed Peas,spotify:track:2pcdcgju5vLavQUhPECggi,love-song title + BEP backpack/funk; likely low bump,medium,deep-big-workout-audit.md,title/artist fit judgment
+remove,Luck of Lucien,A Tribe Called Quest,spotify:track:7EhEPcPa60LlvGuG9R1DOx,"early Tribe playful/jazzy cut, long and low-energy",medium,deep-big-workout-audit.md,duration_ms 282520 + artist fit
+remove,Mack Come Thru,Craig Mack,spotify:track:09F9naSSuQvUQt7cYC0as5,5:56 introspective/slow; workout dead zone,high,deep-big-workout-audit.md,duration_ms 356832 + known artist fit
+remove,Mainstream 307,Non Prophets,spotify:track:6TZY88cGgazojbwEU0WFho,"underground backpack rap, not workout",medium,deep-big-workout-audit.md,artist fit judgment
+remove,Make You Feel That Way,Blackalicious,spotify:track:4TlYG3mKosVWfGbb9VfDh3,beautiful mellow song; not workout,high,deep-big-workout-audit.md,known track feel
+remove,Making Progress,Blackalicious;Lateef The Truthspeaker;Cut Chemist,spotify:track:1W8zqVyBWp5CUkL4fzDnsM,"earnest alt-rap, not a banger",high,deep-big-workout-audit.md,artist/track fit judgment
+remove,Maybe One Day (feat. Common),Brand Nubian;Common,spotify:track:5PlSoBJL82AvgzE6Enx7xv,"soft conscious collab, almost 5 minutes",high,deep-big-workout-audit.md,duration_ms 281026 + artist/title fit
+remove,Memory Loss,Deltron 3030;Del The Funky Homosapien;Dan The Automator;Kid Koala,spotify:track:7lqEuhNhBbpKzgqZEA9y3z,"sci-fi alt-rap, long and lower punch",medium,deep-big-workout-audit.md,duration_ms 279280 + artist fit
+remove,Midnight (feat. Raphael Saadiq),A Tribe Called Quest;Raphael Saadiq,spotify:track:7g2BVLCYyGeVHGGFajED65,smooth late-night Tribe/R&B feature; not workout,high,deep-big-workout-audit.md,title/feature fit judgment
+remove,Milk N' Honey,Anderson .Paak,spotify:track:00skWJ8NVd2eEoMIbQBEps,"funk/soul rap contamination, not BIG rap workout",high,deep-big-workout-audit.md,artist fit judgment
+remove,Mind Playin' Tricks 94,Scarface,spotify:track:53w1Ah5ZByFGQY8Y79oei2,screwed/slow paranoia classic; not workout,high,deep-big-workout-audit.md,album '(Screwed)' + known track feel
+remove,Mr. Nigga,Mos Def;Q-Tip,spotify:track:5D7rdr9WQaNP95c2kqyE1l,"message/concept track, 5:12; workout drag",high,deep-big-workout-audit.md,duration_ms 312533 + known track feel
+remove,New World Water,Mos Def,spotify:track:4pVzrFPT1a4AI6H6Lt4MqO,"message rap concept track, not workout",high,deep-big-workout-audit.md,known track feel
+remove,No Time To Play,Guru;Ronny Jordan;DC Lee,spotify:track:0pPf7GFLcuqp3Eis5Hm5yw,Jazzmatazz smooth jazz/R&B contamination,high,deep-big-workout-audit.md,album/feature fit judgment
+remove,One Day (feat. Mr. 3-2 & Ronnie Spencer),UGK;Mr. 3-2;Ronnie Spencer,spotify:track:2GHp47AE8HTBF9xpG7FIoz,"classic but slow, reflective, 5:24; pacing killer",high,deep-big-workout-audit.md,duration_ms 324173 + known track feel
+remove,Otha Fish,The Pharcyde,spotify:track:1KcZRMyC2tSs3CMIsng9wx,5:21 mellow Pharcyde relationship cut,high,deep-big-workout-audit.md,duration_ms 321506 + known track feel
+remove,Pacifics - Remastered,Digable Planets,spotify:track:3LgIJSDmdih0kp3vr8jUbf,"jazzy chill rap, not pump material",high,deep-big-workout-audit.md,artist/track fit judgment
+remove,Pack The Pipe,The Pharcyde,spotify:track:3jE1ffzfKtnALJVGlXgl7D,stoner novelty + duplicate present; 5:03,high,deep-big-workout-audit.md,duration_ms 303826 + duplicate
+remove,Party For The Fight To Write,Atmosphere,spotify:track:32tSLfoH4QvFld24OOPIzg,backpack/indie rap; title promises more than it delivers,high,deep-big-workout-audit.md,artist fit judgment
+remove,Passin' Me By,The Pharcyde,spotify:track:4G3dZN9o3o2X4VKwt4CLts,classic but wistful slow 5-minute crush rap,high,deep-big-workout-audit.md,duration_ms 303493 + known track feel
+remove,"Peace, Prosperity & Paper",A Tribe Called Quest,spotify:track:0tzssbEHymtRq4Nf1wSyQv,"rarity/remix vibe, smooth not hard",medium,deep-big-workout-audit.md,album/title fit judgment
+remove,Pmdd,Serengeti,spotify:track:2w1NGf93XF74Fvobed5yyN,indie/character rap weirdness; not workout,high,deep-big-workout-audit.md,artist fit judgment
+remove,Pre (feat. SK La' Flare),Earl Sweatshirt;Sk La Flare,spotify:track:4B31QOL13iBeuIsaGD20BS,"Earl headphone sludge, not BIG workout energy",high,deep-big-workout-audit.md,artist/track fit judgment
+remove,Problems,Homeboy Sandman,spotify:track:57pFHeJvH2CNq2AFbsMw22,"indie/headphone rap, 4:34; low bump",high,deep-big-workout-audit.md,duration_ms 274286 + artist fit
+remove,Puffin' On a Cloud,The Beatnuts,spotify:track:0f1RHzZdS34ESOYQYPOn3y,5:10 weed-lounge pacing,medium,deep-big-workout-audit.md,duration_ms 310773 + title fit
+remove,Rapping 2 U,Das Racist;Heems,spotify:track:5dpOM6lR94iK4EzK4lu3Aj,"ironic/slacker rap, not workout",high,deep-big-workout-audit.md,artist fit judgment
+remove,Real Nigga Quotes,Common,spotify:track:1p6PPRNOGrWm316KAwAKJ7,5:24 Common deep cut; too conversational for workout,medium,deep-big-workout-audit.md,duration_ms 324693 + artist fit
+remove,Rebirth Of Slick (Cool Like Dat),Digable Planets,spotify:track:26q6YTrXt9l8qshIveiTX9,duplicate-ish cool jazz-rap classic; not workout,high,deep-big-workout-audit.md,known track feel
+remove,Rebirth of Slick (Cool Like Dat),Digable Planets,spotify:track:4dwgluUxLhueZ32AbFuLZr,"cool jazz-rap classic; explicitly too cool, not workout",high,deep-big-workout-audit.md,known track feel
+remove,Right On,The Roots;Joanna Newsom;STS,spotify:track:0QZkqy0yPdZ4KR8mroQ8CN,Joanna Newsom hook = genre switch; not BIG workout,high,deep-big-workout-audit.md,feature/artist fit judgment
+remove,Runnin',The Pharcyde,spotify:track:0XgpiStoxq1IJncYlPrvZ5,"classic but wistful/chill, almost 5 minutes",high,deep-big-workout-audit.md,known track feel + duration_ms 296266
+remove,San Francisco Knights,People Under The Stairs,spotify:track:0msneWUDfYKAGrifwEDhtl,"sunny underground cruise music, not gym",high,deep-big-workout-audit.md,known track feel
+remove,Save Yourself,Aesop Rock,spotify:track:4jQfI0Gum2XJqG1qpEVLyN,dense 5-minute headphone rap,high,deep-big-workout-audit.md,duration_ms 299600 + artist fit
+remove,Sex Packets,Digital Underground,spotify:track:1Bi7PDEBcwc4njE2ACLYQD,7:20 novelty/funk sex sketch; wrong playlist,high,deep-big-workout-audit.md,duration_ms 440866 + known artist fit
+remove,She Said,The Pharcyde,spotify:track:6HadZejJaG1KfJkXC4HAbv,5:15 mellow relationship track,high,deep-big-workout-audit.md,duration_ms 315826 + known track feel
+remove,Smile,Scarface,spotify:track:6wvfISRCQBOEpIvhX6UsDj,"great song, but mournful/slow 5-minute classic, not workout",high,deep-big-workout-audit.md,duration_ms 300693 + known track feel
+remove,Sometimes I Rhyme Slow,Nice & Smooth,spotify:track:18Mh3v6rBCCpcNYzyaA2RN,title and vibe: slow; novelty-ish classic,high,deep-big-workout-audit.md,title/known track feel
+remove,Song 32,Noname,spotify:track:7GWAIzOmt5iznpu8RbSiSI,poetic low-impact rap; not BIG/workout,high,deep-big-workout-audit.md,artist fit judgment
+remove,Sound Is Vibration,Atmosphere,spotify:track:1vMM8ZJL9T2XHSwo7V5aL5,"headphone/backpack rap, not a BIG banger",high,deep-big-workout-audit.md,artist/track fit judgment
+remove,Sunshine,De La Soul,spotify:track:0iQsIdVdM1vu2dpVO3u087,"title/vibe reads sunny mellow closer, low bump",medium,deep-big-workout-audit.md,artist/title fit judgment
+remove,Sunshine Men,Freestyle Fellowship,spotify:track:5tvj6qRTey3pA3yISWQiFZ,jazz/abstract rap; wrong workout texture,high,deep-big-workout-audit.md,artist/title fit judgment
+remove,The Faces,Aceyalone,spotify:track:6hNJnNmVgbzYaU6b6AUVMW,"abstract/concept rap, low workout punch",medium,deep-big-workout-audit.md,artist/album fit judgment
+remove,The Food - Live,Common,spotify:track:1Ke6bqdvdGJF1ftvuO8qtP,live Common groove; not hard workout energy,medium,deep-big-workout-audit.md,title/live version + artist fit
+remove,The Guidelines,Aceyalone,spotify:track:0WyVk0P8TbNUBeUOaSAdfn,nearly 5 minutes of dense headphone rap,high,deep-big-workout-audit.md,duration_ms 287720 + artist fit
+remove,The L.A. Song,People Under The Stairs,spotify:track:6Gkdq550XBZoACE78rYD6g,laid-back underground cruise track,high,deep-big-workout-audit.md,artist/title fit judgment
+remove,The March,Aceyalone,spotify:track:3ygYuPq0vvhDcu4fxQj1z3,spoken/abstract interlude energy; not a bump track,high,deep-big-workout-audit.md,artist/track fit judgment
+remove,The Night the Earth Cried,Gravediggaz,spotify:track:2d7rz5m9w8C1RauoubFoHz,dark slow narrative horrorcore; kills workout momentum,high,deep-big-workout-audit.md,local CSV metadata + known track feel
+remove,The Quickening,Latyrx (Lateef & Lyrics Born),spotify:track:096J5mhx9o8G2gqpKEscDs,5-minute alt-rap/poetry workout drag,high,deep-big-workout-audit.md,duration_ms 302133 + artist fit
+remove,The Repo Man Sings For You,The Coup;Del The Funky Homosapien,spotify:track:4Tkvo8dIFSvWFoo7zPGqQL,"novelty/story vibe, too theatrical for workout",high,deep-big-workout-audit.md,title/artist fit judgment
+remove,The Turnaround,The Herbaliser,spotify:track:3wJNuYz3p8CJ3iN2xnoHQh,trip-hop/instrumental-adjacent contamination risk,high,deep-big-workout-audit.md,artist/album fit judgment
+remove,The White Sheet,Scarface,spotify:track:0gn68Y9YrkamCiMMensbW8,screwed album + slow Scarface mood,high,deep-big-workout-audit.md,album '(Screwed)' + artist fit
+remove,Time & Space (A New Refutation Of),Digable Planets,spotify:track:32teE6qijDnmALrek8KvPc,"jazz-rap chill, low intensity",high,deep-big-workout-audit.md,artist/album fit judgment
+remove,Twice Inna Lifetime,Black Star;Jane Doe;Punchline;Wordsworth,spotify:track:3zlvo38o7gFkrjKi1mtaoV,5:38 backpack posse cut; headphone rap,high,deep-big-workout-audit.md,duration_ms 338813 + artist fit
+remove,Vibes and Stuff,A Tribe Called Quest,spotify:track:4MdEYuoGhG2RTG3erOiu2H,duplicate present; mellow Tribe vibe not workout,high,deep-big-workout-audit.md,duplicate + track feel
+remove,Wake Up (Reprise in the Sunshine),Brand Nubian,spotify:track:1W1hlU06jN717TLhNXPCPf,5:25 reprise/spoken-message vibe; bad pacing,high,deep-big-workout-audit.md,duration_ms 325533 + title fit
+remove,Wet Dreamz,J. Cole,spotify:track:4tqcoej1zPvwePZCzuAjJd,story/novelty sex-ed rap; wrong workout texture,high,deep-big-workout-audit.md,known track feel
+remove,Whaleface,Felt,spotify:track:7szb5HDxLj9BdArtP0aW3x,indie backpack rap; low BIG fit,high,deep-big-workout-audit.md,artist fit judgment
+remove,Where I'm From,Digable Planets,spotify:track:1962ZwEY7WNQLcmYFn3eR9,"jazz-rap chill, low intensity",high,deep-big-workout-audit.md,artist fit judgment
+remove,Worlds to Run,BUSDRIVER;Milo;Anderson .Paak,spotify:track:59jz14e2H1EkNHiXY7kd05,"5:15 abstract/indie rap, headphone-first",high,deep-big-workout-audit.md,duration_ms 315564 + artist fit
+remove,You Didn't Know That Though,Blackalicious,spotify:track:5I61zQmYw6rFLM0lEgSvkQ,"long conscious/alt-rap, low punch",medium,deep-big-workout-audit.md,duration_ms 275933 + artist fit
+remove,house settling,Quadeca;Danny Brown,spotify:track:10zPOOHRblprd5uilHAXuC,experimental art-rap/genre switch; not BIG playlist,high,deep-big-workout-audit.md,artist/track fit judgment
+review,1st of Tha Month,Bone Thugs-N-Harmony,spotify:track:7xikfgrtJGwruFgmEI2JBP,"classic, melodic, mid-tempo; not hard workout",medium,deep-big-workout-audit.md,known track feel
+review,8 Million Stories,A Tribe Called Quest,spotify:track:0tBlp6zZ4j238CbdXCYy7A,classic but laid-back storytelling; not aggressive enough,medium,deep-big-workout-audit.md,known track feel
+review,ATLiens,Outkast,spotify:track:2vfvGlqCB7oertO5VLE0sz,"classic but spacey/mid-tempo, not hard workout",medium,deep-big-workout-audit.md,known track feel
+review,Air 'Em Out,clipping.,spotify:track:2qig0QsWdE9EF5J6PFZxBb,aggressive but industrial/experimental genre switch,medium,deep-big-workout-audit.md,artist fit judgment
+review,Allah U Akbar - Remastered,Brand Nubian,spotify:track:6EVYdCFX090UqRtBMShvTu,nearly 5 minutes; serious/conscious vibe may drag,medium,deep-big-workout-audit.md,duration_ms 290440 + fit judgment
+review,Allies,Poor Righteous Teachers,spotify:track:0ItyPybRwM30VtaEJRyzqC,"long conscious rap, likely steady not explosive",medium,deep-big-workout-audit.md,duration_ms 269813 + fit judgment
+review,Back Stabbers,Grand Puba,spotify:track:5DqqNpPji8hLfI2ZgMuEwg,5+ minutes and more groove than punch,medium,deep-big-workout-audit.md,duration_ms 305906 + fit judgment
+review,Body Rock,Mos Def;Q-Tip;Tash,spotify:track:7qxMoa63PAfPZSYafDeHij,"good lineup, but 5:11 and smoother lounge-rap edge",medium,deep-big-workout-audit.md,duration_ms 311480 + fit judgment
+review,Can I Get A...,JAŸ-Z;Amil;Ja Rule,spotify:track:4MoHPmjY1nnglkstrrAHk1,"hit energy, but 5:10 and glossy party-R&B edge",medium,deep-big-workout-audit.md,duration_ms 310333 + fit judgment
+review,Chain Remains,Naughty By Nature,spotify:track:6xptoSUBYFx1a5FpI2LLxK,long album cut; less immediate than their bangers,medium,deep-big-workout-audit.md,duration_ms 273200 + fit judgment
+review,Church Pants,Hail Mary Mallon,spotify:track:2ad0JOGfdeDMcaX4BMGDmb,weird indie rap; can bump for weirdos but not BIG-safe,medium,deep-big-workout-audit.md,artist fit judgment
+review,Concrete Schoolyard,Jurassic 5,spotify:track:0dtVSZDRv6PorrnX0cbFT7,J5 classic but 5:21 and friendly cypher energy,medium,deep-big-workout-audit.md,duration_ms 321293 + fit judgment
+review,Dead Presidents II,JAŸ-Z,spotify:track:5Kqr27us3rTeuchp9Z6Inf,classic but moody and 4:26; not a pump track,medium,deep-big-workout-audit.md,known track feel
+review,Down With the King (feat. Pete Rock & C.L. Smooth),Run–D.M.C.;Pete Rock;C.L. Smooth,spotify:track:2oSPru8bef0EMhF9tvMSLn,classic collab but 5:02 and old-school pacing,medium,deep-big-workout-audit.md,duration_ms 302626 + fit judgment
+review,Drop,The Pharcyde,spotify:track:7sT3O2PXs1o12XnCKlv204,"classic/beat bumps, but 5:34 and laid-back vocals",medium,deep-big-workout-audit.md,duration_ms 334466 + track feel
+review,Earth People,Dr. Octagon,spotify:track:5AIt6kPothKids503sMGtA,iconic weird rap but sci-fi novelty switch,medium,deep-big-workout-audit.md,artist/track fit judgment
+review,Excursions,A Tribe Called Quest,spotify:track:4tEaytMs86hIaOSsiGoLcP,classic opener but mellow jazz-rap; not a lift banger,medium,deep-big-workout-audit.md,known track feel
+review,Fantastic Voyage,Coolio,spotify:track:3QlTzofanSqDWywxEzGGE2,party classic but novelty/funk-pop and 5:34,medium,deep-big-workout-audit.md,duration_ms 334440 + known track feel
+review,"Floyd Mayweather (feat. Travis Scott, Gucci Mane and Gunna)",Young Thug;Travis Scott;Gucci Mane;Gunna,spotify:track:445H9R5iW5mnLROKFRxCAY,"modern trap bump, but 5:58 bloat hurts pacing",medium,deep-big-workout-audit.md,duration_ms 358506
+review,"Gods, Earths and 85ers (feat. Nine)",Poor Righteous Teachers;Nine,spotify:track:39iWH1YoaEHt7wpFMihHcK,"conscious long cut, likely flow tax",medium,deep-big-workout-audit.md,duration_ms 293853 + fit judgment
+review,Grown Man Sport,Pete Rock;InI,spotify:track:6dRj771QZr0KOQVwaB6ykM,"dope but smooth Pete Rock head-nod, not gym attack",medium,deep-big-workout-audit.md,artist/track fit judgment
+review,Grown Up,Danny Brown,spotify:track:2KrkWcSP0oFWBUZzvj9KjS,fun but nostalgic/novelty; not as hard as Danny bangers,medium,deep-big-workout-audit.md,track fit judgment
+review,Halo,Hieroglyphics,spotify:track:15pE3o4NXiJc6zQzmfB5AC,nearly 5 minutes of backpack rap,medium,deep-big-workout-audit.md,duration_ms 290013 + artist fit
+review,Hardtimes,Bone Thugs-N-Harmony,spotify:track:4e9LpEuUK5nLda2fQl48Gq,melodic Bone pacing may be too soft,medium,deep-big-workout-audit.md,artist/track fit judgment
+review,Here Comes the Gravediggaz,Gravediggaz,spotify:track:3vQKMKcHiL8KjoeMaUpoyO,"horrorcore novelty switch; maybe fun, maybe goofy",medium,deep-big-workout-audit.md,artist/title fit judgment
+review,Hustler,The Ballers,spotify:track:6PN5WyvWieG1uWDAx5CwYS,5:37 regional cut; possible drag unless it truly slaps,medium,deep-big-workout-audit.md,duration_ms 337250 + limited familiarity
+review,Illusions,Cypress Hill,spotify:track:3WSjGzl80CK4BhYDi1FlJE,"dark/mid-tempo stoner rap, not peak workout",medium,deep-big-workout-audit.md,track feel judgment
+review,Jazz (We've Got),A Tribe Called Quest,spotify:track:7AgMX97ljLm9BzszyyXEYZ,classic but literally jazz-chill energy,medium,deep-big-workout-audit.md,known track feel
+review,Jurass Finish First,Jurassic 5,spotify:track:7KyxAfvLBfpvHmlFTTLs0N,"long J5 cypher energy, not hard enough",medium,deep-big-workout-audit.md,duration_ms 275293 + artist fit
+review,Just Don't Learn,Brand Nubian,spotify:track:5wMUecsaSEc9Tj0fWEMYhk,"5:14 deep cut, questionable energy",medium,deep-big-workout-audit.md,duration_ms 314404 + fit judgment
+review,Keep On,Grand Puba,spotify:track:5H990baSC64FIBJrudCA98,"5:04 smooth groove, likely drags",medium,deep-big-workout-audit.md,duration_ms 304160 + fit judgment
+review,Life's a Bitch (feat. AZ & Olu Dara),Nas;AZ;Olu Dara,spotify:track:2LhhnqrHPWvXYveZVHLKrd,"classic, but reflective and smooth; not a workout bump",medium,deep-big-workout-audit.md,track feel judgment
+review,Like That,Black Eyed Peas;Q-Tip;Talib Kweli;CeeLo Green;John Legend,spotify:track:5DjWWVI3WsxMIvDbr6TSLR,stacked lineup but polished crossover feel may dilute,medium,deep-big-workout-audit.md,artist/feature fit judgment
+review,Mastermind,Deltron 3030;Del The Funky Homosapien;Dan The Automator;Kid Koala,spotify:track:0uMn8WKu3qtQLaUyal1bsz,"great sci-fi rap, but genre-world detour",medium,deep-big-workout-audit.md,artist/album fit judgment
+review,Me Myself and I,De La Soul,spotify:track:792UwI6utk5DMQUT1KXa5E,classic but playful/novelty old-school switch,medium,deep-big-workout-audit.md,known track feel
+review,Nappy Heads - Remix,Fugees;Ms. Lauryn Hill;Wyclef Jean;Pras;Salaam Remi,spotify:track:6grtrJgVwgmYFywLqHqXKk,5:22 remix; may drag versus tighter Fugees cuts,medium,deep-big-workout-audit.md,duration_ms 322013
+review,Oakland Blackouts,Hieroglyphics,spotify:track:7FXj7qI1rSovFpvVjleUrE,long backpack crew track; maybe too cypher-y,medium,deep-big-workout-audit.md,duration_ms 271400 + artist fit
+review,Press Rewind,Del The Funky Homosapien,spotify:track:736y1ZQptSw5iaMkbmvu9X,long Del deep cut; likely quirky pacing,medium,deep-big-workout-audit.md,duration_ms 277440 + artist fit
+review,Public Enemy No. 1,Public Enemy,spotify:track:2itwgFl4VCzVEF9xdV3Rr2,important old-school classic but long and less workout-hard,medium,deep-big-workout-audit.md,duration_ms 280360 + fit judgment
+review,Push It,Salt-N-Pepa,spotify:track:6sT9MWlJManry3EQwf4V80,"party classic, but novelty/80s switch may feel corny in BIG mix",medium,deep-big-workout-audit.md,track/era fit judgment
+review,Put It In The Air,Talib Kweli;DJ Quik,spotify:track:7qgUQBliDjhSNrkjwwQGG0,"nearly 5 minutes, smoother than hard",medium,deep-big-workout-audit.md,duration_ms 296866 + artist fit
+review,Rap Promoter,A Tribe Called Quest,spotify:track:6CCIqr8xROr3jTnXf4GI3B,short/light Tribe cut; may be filler not fire,medium,deep-big-workout-audit.md,duration_ms 133000 + track fit
+review,Ready or Not,Fugees;Ms. Lauryn Hill;Wyclef Jean;Pras,spotify:track:3vZO25GdYuqFrR1kzZADnp,classic but slow/haunting; not a workout banger,medium,deep-big-workout-audit.md,known track feel
+review,Regulate,Warren G;Nate Dogg,spotify:track:7nYvUtkQMx1v80S2FH2s9J,"classic cruising G-funk, not workout intensity",medium,deep-big-workout-audit.md,known track feel
+review,Resurrection,Common,spotify:track:4u7hiFNXUeTG3A4dqQrkcd,classic but thoughtful and mid-tempo; maybe not gym,medium,deep-big-workout-audit.md,known track feel
+review,Run for Your Life,clipping.;La Chat,spotify:track:2NStks0WIel0kV3tJ7GgXT,aggressive but horror/experimental pacing; may jar,medium,deep-big-workout-audit.md,artist fit judgment
+review,Same OG,Casual,spotify:track:1GmB4KfvxvMVN5r6Hubtf2,"underground head-nod, not obvious workout punch",medium,deep-big-workout-audit.md,artist fit judgment
+review,Saturday,The Ballers,spotify:track:1dTO1r65gxBBerH4vpJ6uA,"unknown/region cut, 4:43; likely pacing question",low,deep-big-workout-audit.md,duration_ms 283354 + limited familiarity
+review,Simply,De La Soul,spotify:track:6pu2wqhMcg4rmyU8UW1EYt,"De La album cut, likely too smooth for workout",medium,deep-big-workout-audit.md,artist fit judgment
+review,Slow Down,Brand Nubian,spotify:track:6i4Gu9ogL4kClgBzj3NZ6g,title says it; classic but maybe too relaxed,medium,deep-big-workout-audit.md,title/known track feel
+review,Smooth Operator,Big Daddy Kane,spotify:track:1Z4mVNtYGnpjHUoZVo3IMU,classic but smooth/long; may soften workout,medium,deep-big-workout-audit.md,title + duration_ms 284466
+review,Stress The World,Del The Funky Homosapien,spotify:track:3r5GTn4oa5GlcUB1APfASy,longer Del cut; likely too quirky/headphone,medium,deep-big-workout-audit.md,duration_ms 284066 + artist fit
+review,Syntax Era,Leaders of the New School,spotify:track:5jcCjmsGLwahXNwuqxTevL,"longer old-school cut, likely busy but not hard enough",medium,deep-big-workout-audit.md,duration_ms 278760 + fit judgment
+review,Synthesizer (feat. George Clinton),Outkast;George Clinton,spotify:track:3sQDstyMhCcDJ3mY6onZez,"great weird Outkast, but 5:11 funk detour",medium,deep-big-workout-audit.md,duration_ms 311649 + genre switch
+review,The 6th Sense,Common,spotify:track:4uEgNznLaLZAfkHn36s7cC,"great Primo beat, but 5:18 conscious/head-nod pacing",medium,deep-big-workout-audit.md,duration_ms 318800 + track feel
+review,The Mask,Fugees;Ms. Lauryn Hill;Wyclef Jean;Pras,spotify:track:6T1FGOC96wa0vaZ6qIz8VK,longer Fugees album cut; maybe too mid-tempo,medium,deep-big-workout-audit.md,duration_ms 290560 + fit judgment
+review,The Story,Dred Scott,spotify:track:27jMtgZfMDeQxAQmQ3BWw6,"storytelling cut, likely not driving enough",medium,deep-big-workout-audit.md,title/artist fit judgment
+review,Time Is Too Expensive,Del The Funky Homosapien,spotify:track:1VweX3Fln4e2lytc5W0C6M,long Del cut; likely too odd/headphone,medium,deep-big-workout-audit.md,duration_ms 287426 + artist fit
+review,Too Many Rappers - New Reactionaries Version,Beastie Boys;Nas,spotify:track:4glAkXaI3bMjXppg8WYntJ,"has names, but novelty/late-Beasties energy may jar",medium,deep-big-workout-audit.md,track fit judgment
+review,We Can Get Down,A Tribe Called Quest,spotify:track:4tnbcPfOSZq5VAU67XxIdN,"classic but mellow; fine vibe, questionable lift pace",medium,deep-big-workout-audit.md,track feel judgment
+review,Word...Life,O.C.,spotify:track:5SlDvIjiBUXf8sP2GR9mfV,"great record but nearly 5 minutes, low workout urgency",medium,deep-big-workout-audit.md,duration_ms 296813 + fit judgment
+review,World Of Entertainment (WOE Is Me),Jurassic 5,spotify:track:7fQfwi6paouslxjktmJtWk,J5 precision rap but polite/low aggression,medium,deep-big-workout-audit.md,artist fit judgment
+review,Worst Comes To Worst - Edited,Dilated Peoples,spotify:track:7aSnPAggMMgElb6BgXeSEw,solid but edited version and mid-tempo; maybe not BIG enough,medium,deep-big-workout-audit.md,version/track feel judgment
+review,Zealots,Fugees;Ms. Lauryn Hill;Wyclef Jean;Pras,spotify:track:52PgJoRz30sRQGOGqXYKdX,classic but mid-tempo and not workout-direct,medium,deep-big-workout-audit.md,track feel judgment
+keep,Juicy - 2005 Remaster,The Notorious B.I.G.,spotify:track:5ByAIlEEnxYdvpnezg7HTX,classic BIG anthem; not a workout hammer but belongs unless playlist is strict hard-only,medium,deep-big-workout-audit.md,known track feel

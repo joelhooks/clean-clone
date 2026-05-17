@@ -1,0 +1,168 @@
+# Deep Playlist Audit Summary
+
+No Spotify mutation performed. This is the second-pass AI/research/version audit after the first cull.
+
+## Output files
+- `reports/deep-clean-cull-decisions.csv`
+- `reports/deep-big-cull-decisions.csv`
+- `reports/deep-duplicate-version-decisions.csv`
+
+## Counts
+- Clean deep decisions: `{'remove': 55, 'review': 125, 'keep': 3}`
+- BIG deep decisions: `{'remove': 114, 'review': 64, 'keep': 1}`
+- Duplicate/version findings: `180`
+
+## Clean: high-confidence removals
+
+- 1-800 Suicide — Gravediggaz — self-harm/violence/display-title: Title alone is disqualifying for family-ish; horrorcore/self-harm content.
+- 99 Problems — JAŸ-Z — bleeped_clean_edit: Non-explicit playlist version of a profanity-driven hook song. Clean edit necessarily guts repeated hook and several verses.
+- 99 Problems — JAŸ-Z — misogyny/display-title/profanity: Title/hook is adult/misogyny-coded even clean. Not family-ish.
+- A Milli - Album Version (Edited) — Lil Wayne — bleeped_clean_edit: Title is explicitly edited; clean lyric page still shows dense profanity/drug/sex content, meaning the audio is likely a constant bleep/dropout festival. Neuters the song’s whole machine-gun flow.
+- B.M.F. (Blowin' Money Fast) - Album Version (Edited) — Rick Ross;Styles P — bleeped_clean_edit: Hook and verses repeatedly use censored profanity/drug/crime language. Clean edit likely has repeated gaps and weakens the anthem.
+- B.M.F. (Blowin' Money Fast) - Album Version (Edited) — Rick Ross;Styles P — drugs/violence/crime: Clean edit, but content is drug lord/crime fantasy. Not family-ish.
+- Back That Thang Up — JUVENILE;Mannie Fresh;Lil Wayne — bleeped_clean_edit: Clean playlist has the explicit-title-era hit but non-explicit flag; clean/radio versions usually rewrite the core hook/title, changing the whole song.
+- Back That Thang Up — JUVENILE;Mannie Fresh;Lil Wayne — sexual content/misogyny: Clean flag does not rescue this; title/hook are sexual and club-strip context.
+- Big Poppa - 2005 Remaster — The Notorious B.I.G. — sexual content/drugs: Adult club/sex/weed content despite explicit=false. Not family-ish.
+- Can I Get A... — JAŸ-Z;Amil;Ja Rule — sexual content/misogyny: Radio/clean may mute slurs, but premise/hook is sexual and misogynistic. Not family-ish.
+- Can I Get A... — JAŸ-Z;Amil;Ja Rule — duplicate/high-risk sexual content: Duplicate high-risk entry if de-duping by URI/title; remove once.
+- Crumblin' Erb — Outkast — drugs: Title/content explicitly about weed. Not family-ish.
+- Doobie Ashtray — Devin The Dude — bleeped_clean_edit: Album is marked Amended and song is weed-centered; clean/amended version likely neuters the whole concept.
+- Doobie Ashtray — Devin The Dude — drugs: Title/content are weed-forward. `Amended` does not make it family-ish.
+- Drop It Like It's Hot - Extra Clean Radio Edit — Snoop Dogg;Pharrell Williams — bleeped_clean_edit: Extra-clean edit blanks whole phrases in verses and chorus-adjacent lines. The point of the song survives, but the radio edit has obvious holes.
+- Fast Lane — Bad Meets Evil — sexual content/violence/profanity: Eminem/Royce track is dense with adult insults and violent/sexual punchlines even when explicit=false.
+- Forgot About Dre - Album Version (Edited) — Dr. Dre;Eminem — bleeped_clean_edit: Explicitly edited 2001 cut; rapid Dre/Eminem verses are packed with profanity/violence, so edits are likely frequent and flow-breaking.
+- Forgot About Dre - Album Version (Edited) — Dr. Dre;Eminem — violence/profanity: Edited version still has violent revenge/fight imagery. Not family-ish.
+- Got Your Money (feat. Kelis) — Ol' Dirty Bastard;Kelis — misogyny/sexual content/display-title: Album title in metadata is uncensored `Nigga Please`; song hook/content is sexual/objectifying. Spotify explicit=false is not enough here.
+- Hard in Da Paint — Waka Flocka Flame — bleeped_clean_edit: Clean lyric transcriptions are basically Swiss cheese: repeated Flocka ad-libs/blanked nouns/gun words replace core bars. This one is famously wrecked clean.
+- Hard in Da Paint — Waka Flocka Flame — violence: Even clean versions are aggressive gun/violence trap. Not family-ish.
+- Hell on Earth (Front Lines) — Mobb Deep — violence: Mobb Deep war/street violence content. Not family-ish.
+- Hot In Herre — Nelly — sexual content: Radio-friendly classic but hook is literally about taking clothes off. Not family-ish.
+- How High - Remix — Redman;Method Man — drugs: Weed anthem. Explicit=false is irrelevant for family-ish use.
+- Hustle Hard Remix - Album Version (Edited) — Ace Hood;Rick Ross;Lil Wayne — bleeped_clean_edit: Long remix with Wayne/Ross/Ace Hood profanity-heavy verses; explicit `Edited` title signals lots of censor hits.
+- Hustlin' — Rick Ross — bleeped_clean_edit: Core hook/verses are drug-dealing/profanity centered. Clean version tends to hollow out the whole premise.
+- Hustlin' — Rick Ross — drugs/crime: Drug dealing anthem. Spotify false flag fails family-ish.
+- I Get Around - Album Version (Edited) — 2Pac — bleeped_clean_edit: Explicitly edited 2Pac party/sex track; likely repeated muting and sanitized bars.
+- I Get Around - Album Version (Edited) — 2Pac — sexual content/misogyny: Edited version may censor profanity, but the song premise is promiscuity/objectifying women. Not family-ish.
+- Ima Boss (T.I., Birdman, Lil' Wayne, DJ Khaled, Rick Ross & Swizz Beatz) - Remix — Meek Mill;Birdman;DJ Khaled;Lil Wayne;Rick Ross;Swizz Beatz;T.I. — bleeped_clean_edit: Huge posse remix with explicit-heavy verses from Wayne/Ross/Meek/T.I.; clean edit likely gets shredded.
+- Monster - Album Version (Edited) — Kanye West;JAŸ-Z;Rick Ross;Nicki Minaj;Bon Iver — bleeped_clean_edit: Long posse cut with heavy explicit language/sexual lines. Edited version likely has constant mutes and kills Nicki/Kanye/Jay verses’ punchlines.
+- Ms. Fat Booty 2 — Mos Def;Ghostface Killah — sexual content/display-title: Title is sexual/objectifying; content likely adult relationship/sex. Not family-ish.
+- Ni**as In Paris - Album Version (Edited) — JAŸ-Z;Kanye West — bleeped_clean_edit: Song title/hook depends on censored word; source lists clean/edited version with masked repeated hook/profanity. Clean version is intrinsically compromised.
+- Not Like Us — Kendrick Lamar — sexual allegations/profanity/beef: Even clean version is an adult diss track built around sex-crime allegations and repeated insults. Not family-ish.
+- PISTOL PACCIN — NLE Choppa;BigXthaPlug — violence/display-title: Title is gun violence. Spotify explicit=false but display alone fails family-ish.
+- Push It - Album Version (Edited) — Rick Ross — bleeped_clean_edit: Hook/verses are drug/profanity centered; edited version is likely neutered.
+- Push It - Album Version (Edited) — Rick Ross — drugs/crime: Clean edit of drug-trade anthem. Not family-ish.
+- ROCKSTAR (feat. Roddy Ricch) — DaBaby;Roddy Ricch — bleeped_clean_edit: Violence/profanity-driven hit marked non-explicit; clean edit commonly mutes key bars and makes the hook toothless.
+- ROCKSTAR (feat. Roddy Ricch) — DaBaby;Roddy Ricch — violence: Clean version still centers guns/violence (`brand new Lamborghini, cop car...`). Not family-ish.
+- Real Nigga Quotes — Common — bleeped_clean_edit: Title/content are inherently unclean; non-explicit flag implies significant censorship or metadata weirdness. Bad fit for clean playlist quality.
+- Real Nigga Quotes — Common — display-title issue/slurs: Title itself contains uncensored N-word, despite Spotify explicit=false. Lyrics also include repeated profanity/sexual references. Bad for family-ish playlist even before playback.
+- Ruff Ryders Anthem — DMX — bleeped_clean_edit: CSV version is non-explicit; known clean versions are widely disliked and heavily sanitized. The song’s aggression gets defanged.
+- Soul Survivor — Jeezy;Akon — drugs/crime: Drug dealing/survival narrative. Clean flag does not make it family-ish.
+- Started From the Bottom - Edited Version — Drake — bleeped_clean_edit: The hook/identity of the track leans on explicit phrasing; edited version is noticeably sanitized and weaker.
+- Thug Passion (ft. Jewell, Outlawz, The Storm) — 2Pac;Jewell;Storm;Outlawz — alcohol/sexual content: Title is cocktail/adult-party context; All Eyez On Me material is not family-ish even when explicit=false.
+- Twinz (Deep Cover 98) (feat. Fat Joe) — Big Pun;Fat Joe — bleeped_clean_edit: Profanity/violence-heavy classic marked non-explicit; clean edit likely has many holes.
+- Twinz (Deep Cover 98) (feat. Fat Joe) — Big Pun;Fat Joe — violence/profanity: Violent street rap classic; explicit=false likely bad metadata/clean but not family-ish.
+- WHATS POPPIN (feat. DaBaby, Tory Lanez & Lil Wayne) - Remix — Jack Harlow;Tory Lanez;DaBaby;Lil Wayne — bleeped_clean_edit: Four-rapper remix with lots of explicit punchlines. Clean edit is likely constant censoring.
+- family ties (with Kendrick Lamar) — Baby Keem;Kendrick Lamar — bleeped_clean_edit: Profanity-heavy hit marked non-explicit; clean edit likely has frequent holes and weakens Kendrick/Keem verses.
+- m.A.A.d city — Kendrick Lamar;MC Eiht — bleeped_clean_edit: Profanity/violence-dense track marked non-explicit in playlist. Clean version is likely riddled with blanks, especially MC Eiht section.
+- m.A.A.d city — Kendrick Lamar;MC Eiht — violence/drugs: Intense gang violence/drug trauma narrative. Great record, wrong playlist.
+
+## BIG: high-confidence removals
+
+- 40 Winks — Jonwayne — sleepy/headphone rap by title and artist, no bump
+- 95 Radios — Open Mike Eagle;Has-Lo — headphone indie rap; low bump
+- A Better Place — clipping. — experimental concept-rap, low workout bump
+- A To G — Blackalicious — alphabet/novelty technical rap; clever, not workout
+- A8 — Black Eyed Peas — pre-pop BEP backpack/funk groove, not nasty BIG energy
+- Acid Raindrops — People Under The Stairs;Camel MC — stoned chill classic; anti-workout
+- America, the Beautiful — Homeboy Sandman — concept/indie rap, not banger
+- Apocalypse (feat. Refugee All Stars) — Wyclef Jean;Refugee All Stars — non-rap/world-crossover contamination risk
+- Astronomy (8th Light) — Black Star;Weldon Irvine — thoughtful/jazzy Black Star, low workout intensity
+- Aural Pleasure — Blackalicious;Jaguar Wright — soulful alt-rap/R&B, nearly 5 min; not BIG nasty
+- Betrayal — Gang Starr;Scarface — heavy story track, nearly 5 minutes; drags workout
+- Between The Lines — Atmosphere — 5:19 Atmosphere headphone rap, workout drag
+- Blue Flowers — Dr. Octagon — iconic weird/slow sci-fi rap, not workout
+- Bonita Applebum — A Tribe Called Quest — classic love-jazz rap, not workout
+- Bop Gun (One Nation) - Remastered — Ice Cube;George Clinton — 11-minute funk detour; impossible workout pacing
+- Born 2 Live — O.C. — reflective classic, low-energy workout drag
+- Brain Washers — Blackalicious;Ben Harper — 6:22 and Ben Harper genre drift; hard no for workout
+- Brown Skin Lady — Black Star — 5:46 love/poetry track, beautiful but workout poison
+- Buddah In the Air (feat. Carl Thomas & Gob Goblin) — The Beatnuts;Carl Thomas;Gob Goblin — 6+ minutes, weed/R&B sprawl; brutal pacing
+- Can It Be All So Simple / Intermission — Wu-Tang Clan — 6:54 with intermission; classic material but bad pacing
+- Coffee — Aesop Rock;John Darnielle — 9:34 track with indie-rock hidden/extended structure; absolute pacing murder
+- Deception — Blackalicious — 5:12 conscious alt-rap, not bump-first
+- Don't Forget The Bass — Del The Funky Homosapien — long quirky Del cut; more head-nod than gym attack
+- Examination Of What — Digable Planets — jazz-rap chill, 4:44; not gym
+- Eyes — Homeboy Sandman — headphone/indie rap, low bump
+- Fellowship (feat. Senim Silla, One Be Lo & Athletic Mic League) — Binary Star;Senim Silla;One Be Lo;Athletic Mic League — 5:41 backpack posse cut; too long/headphone
+- For Pete's Sake — Pete Rock & C.L. Smooth — 5:54 smooth old-school groove, too long
+- Free or Dead — Atmosphere — slow headphone rap; momentum sag
+- Ghettos of the Mind — Pete Rock & C.L. Smooth — smooth 5-minute head-nod, not workout
+- Habitat — Mos Def — reflective neighborhood storytelling, low workout punch
+- Hand of a Dead Body — Scarface — screwed version + 5:32 = workout mud
+- Hey Young World — Slick Rick — classic but gentle/message rap; workout drag
+- His Name Is Mutty Ranks — A Tribe Called Quest — short skit/novelty-ish cut; disrupts flow
+- Hymnal — Open Mike Eagle;Sammus — abstract/indie rap energy, too thinky for workout
+- I Seen a Man Die — Scarface — classic, but tragic slow narrative; no workout pace
+- If It Wasn't for You — Handsome Boy Modeling School;De La Soul;Starchild Excalibur — quirky lounge/alt-rap contamination, not workout
+- Keep Ya Head Up — 2Pac — classic message song; not workout pace
+- Kill The Messenger — Aesop Rock — dense Aesop headphone rap; nearly 5 minutes
+- Kirby — Aesop Rock — cat song novelty; funny, not BIG workout
+- Le Bien, Le Mal — Guru;MC Solaar — Jazzmatazz/French jazz-rap detour
+- Lifesaver — Guru;Baybe — Jazzmatazz/R&B jazz rap contamination
+- Mack Come Thru — Craig Mack — 5:56 introspective/slow; workout dead zone
+- Make You Feel That Way — Blackalicious — beautiful mellow song; not workout
+- Making Progress — Blackalicious;Lateef The Truthspeaker;Cut Chemist — earnest alt-rap, not a banger
+- Maybe One Day (feat. Common) — Brand Nubian;Common — soft conscious collab, almost 5 minutes
+- Midnight (feat. Raphael Saadiq) — A Tribe Called Quest;Raphael Saadiq — smooth late-night Tribe/R&B feature; not workout
+- Milk N' Honey — Anderson .Paak — funk/soul rap contamination, not BIG rap workout
+- Mind Playin' Tricks 94 — Scarface — screwed/slow paranoia classic; not workout
+- Mr. Nigga — Mos Def;Q-Tip — message/concept track, 5:12; workout drag
+- New World Water — Mos Def — message rap concept track, not workout
+- No Time To Play — Guru;Ronny Jordan;DC Lee — Jazzmatazz smooth jazz/R&B contamination
+- One Day (feat. Mr. 3-2 & Ronnie Spencer) — UGK;Mr. 3-2;Ronnie Spencer — classic but slow, reflective, 5:24; pacing killer
+- Otha Fish — The Pharcyde — 5:21 mellow Pharcyde relationship cut
+- Pacifics - Remastered — Digable Planets — jazzy chill rap, not pump material
+- Pack The Pipe — The Pharcyde — stoner novelty + duplicate present; 5:03
+- Party For The Fight To Write — Atmosphere — backpack/indie rap; title promises more than it delivers
+- Passin' Me By — The Pharcyde — classic but wistful slow 5-minute crush rap
+- Pmdd — Serengeti — indie/character rap weirdness; not workout
+- Pre (feat. SK La' Flare) — Earl Sweatshirt;Sk La Flare — Earl headphone sludge, not BIG workout energy
+- Problems — Homeboy Sandman — indie/headphone rap, 4:34; low bump
+- Rapping 2 U — Das Racist;Heems — ironic/slacker rap, not workout
+- Rebirth Of Slick (Cool Like Dat) — Digable Planets — duplicate-ish cool jazz-rap classic; not workout
+- Rebirth of Slick (Cool Like Dat) — Digable Planets — cool jazz-rap classic; explicitly too cool, not workout
+- Right On — The Roots;Joanna Newsom;STS — Joanna Newsom hook = genre switch; not BIG workout
+- Runnin' — The Pharcyde — classic but wistful/chill, almost 5 minutes
+- San Francisco Knights — People Under The Stairs — sunny underground cruise music, not gym
+- Save Yourself — Aesop Rock — dense 5-minute headphone rap
+- Sex Packets — Digital Underground — 7:20 novelty/funk sex sketch; wrong playlist
+- She Said — The Pharcyde — 5:15 mellow relationship track
+- Smile — Scarface — great song, but mournful/slow 5-minute classic, not workout
+- Sometimes I Rhyme Slow — Nice & Smooth — title and vibe: slow; novelty-ish classic
+- Song 32 — Noname — poetic low-impact rap; not BIG/workout
+- Sound Is Vibration — Atmosphere — headphone/backpack rap, not a BIG banger
+- Sunshine Men — Freestyle Fellowship — jazz/abstract rap; wrong workout texture
+- The Guidelines — Aceyalone — nearly 5 minutes of dense headphone rap
+- The L.A. Song — People Under The Stairs — laid-back underground cruise track
+- The March — Aceyalone — spoken/abstract interlude energy; not a bump track
+- The Night the Earth Cried — Gravediggaz — dark slow narrative horrorcore; kills workout momentum
+- The Quickening — Latyrx (Lateef & Lyrics Born) — 5-minute alt-rap/poetry workout drag
+- The Repo Man Sings For You — The Coup;Del The Funky Homosapien — novelty/story vibe, too theatrical for workout
+- The Turnaround — The Herbaliser — trip-hop/instrumental-adjacent contamination risk
+- The White Sheet — Scarface — screwed album + slow Scarface mood
+- Time & Space (A New Refutation Of) — Digable Planets — jazz-rap chill, low intensity
+- Twice Inna Lifetime — Black Star;Jane Doe;Punchline;Wordsworth — 5:38 backpack posse cut; headphone rap
+- Vibes and Stuff — A Tribe Called Quest — duplicate present; mellow Tribe vibe not workout
+- Wake Up (Reprise in the Sunshine) — Brand Nubian — 5:25 reprise/spoken-message vibe; bad pacing
+- Wet Dreamz — J. Cole — story/novelty sex-ed rap; wrong workout texture
+- Whaleface — Felt — indie backpack rap; low BIG fit
+- Where I'm From — Digable Planets — jazz-rap chill, low intensity
+- Worlds to Run — BUSDRIVER;Milo;Anderson .Paak — 5:15 abstract/indie rap, headphone-first
+- house settling — Quadeca;Danny Brown — experimental art-rap/genre switch; not BIG playlist
+
+## Recommended next approval gates
+
+- Clean sharper axe: remove `deep-clean-cull-decisions.csv decision=remove`.
+- Clean bleep-quality axe: remove `issue_category=bleeped_clean_edit decision=remove` even if content is otherwise acceptable.
+- BIG sharper axe: remove `deep-big-cull-decisions.csv decision=remove`, but consider reviewing medium-confidence classics first.
+- Dedupe/version cleanup: remove exact duplicate URIs automatically; review non-exact version conflicts before mutation.
