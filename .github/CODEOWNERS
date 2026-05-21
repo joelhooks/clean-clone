@@ -1,0 +1,11 @@
+# Supply-chain choke points: workflows, dependencies, app code, scripts, and config.
+.github/workflows/ @joelhooks
+.github/actions/ @joelhooks
+package.json @joelhooks
+pnpm-lock.yaml @joelhooks
+bun.lock @joelhooks
+package-lock.json @joelhooks
+yarn.lock @joelhooks
+.npmrc @joelhooks
+src/ @joelhooks
+scripts/ @joelhooks
