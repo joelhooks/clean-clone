@@ -28,7 +28,7 @@
 	},
 	"dependencies": {
 		"@libsql/client": "^0.17.3",
-		"better-auth": "^1.6.11",
+		"better-auth": "^1.6.13",
 		"drizzle-orm": "^0.45.2",
 		"effect": "^3.21.2",
 		"inngest": "^4.4.0",
